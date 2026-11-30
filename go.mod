@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/spf13/cobra v1.10.2
-	google.golang.org/api v0.316.0
+	google.golang.org/api v0.317.0
 )
 
 require (
